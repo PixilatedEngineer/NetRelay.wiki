@@ -20,5 +20,5 @@ make git clone to the web root directory of the web server
 
 #Usage
 
-Navigate the the root URL, add your relay(s)
+Navigate the the root URL, add your relay(s). 
 Automatic relay switching events are implemented via crontab entries added under webserver user (www-data?)
