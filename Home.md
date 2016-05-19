@@ -16,4 +16,9 @@ Can be run on most Linux installations. Was tested on Raspberry Pi running Raspb
 
 #Installation
 
-make git clone to the web root directory of the webserver, or a subdirectory (not tested)
+make git clone to the web root directory of the web server
+
+#Usage
+
+Navigate the the root URL, add your relay(s)
+Automatic relay switching events are implemented via crontab entries added under webserver user (www-data?)
