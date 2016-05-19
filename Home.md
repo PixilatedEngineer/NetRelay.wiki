@@ -3,7 +3,7 @@
 [Hi-Link](http://www.hlktech.com/) HLK-SW16 16-channel relay with Ethernet and WiFi interface
 
 # Protocol
-
+Relays are controlled via proprietary UDP protocol on port 8080. There is no authentication at all.
 
 # Prerequisites
 
