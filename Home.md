@@ -8,10 +8,10 @@
 # Prerequisites
 
 Can be run on most Linux installations. Was tested on Raspberry Pi running Raspbian
-MySQL (or MariaDB, Percona)
-Webserver (tested with Apache 2.4)
-PHP
-Cron
+* MySQL (or MariaDB, Percona)
+* Webserver (tested with Apache 2.4)
+* PHP
+* Cron
 
 #Installation
 
