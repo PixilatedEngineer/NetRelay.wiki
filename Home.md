@@ -12,6 +12,7 @@ Can be run on most Linux installations. Was tested on Raspberry Pi running Raspb
 * Webserver (tested with Apache 2.4)
 * PHP
 * Cron
+* Python >2.7
 
 #Installation
 
